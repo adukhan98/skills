@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delusional"
+  short_description: "Rewrite my prompt into three bolder versions"
+  default_prompt: "Use $delusional to rewrite this prompt into Stretched, Bold, and Delusional versions before doing any work."
