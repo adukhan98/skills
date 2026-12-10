@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Content Engine"
+  short_description: "Bi-weekly multi-source YouTube research, fact-checked scripts, and Google Docs export"
+  default_prompt: "Use $youtube-content-engine to discover 12 fresh video ideas from YouTube, X, Reddit, Hacker News, and Substack, verify every claim with deep research, write plain-English filming scripts, audit them, and upload to Google Docs."

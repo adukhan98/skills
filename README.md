@@ -5,7 +5,7 @@
 **A small skill library for turning vague ideas into reviewed, verified software.**
 
 <img alt="Codex ready" src="https://img.shields.io/badge/Codex-ready-111827?style=flat-square">
-<img alt="22 skills" src="https://img.shields.io/badge/skills-22-2563EB?style=flat-square">
+<img alt="23 skills" src="https://img.shields.io/badge/skills-23-2563EB?style=flat-square">
 <img alt="Local first" src="https://img.shields.io/badge/workflow-local--first-059669?style=flat-square">
 
 </div>
@@ -91,6 +91,7 @@ The workflow does not force busywork:
 | [`goalstorm`](./goalstorm) | Turns a defined outcome into disjoint parallel-agent ownership, synthesis, and verification. |
 | [`copywriting`](./copywriting) | Writes and rewrites social, product, email, and repository copy in my voice. |
 | [`delusional`](./delusional) | Rewrites a prompt into three more ambitious versions (Stretched, Bold, Delusional), each with an outside check, and asks which to run. |
+| [`youtube-content-engine`](./youtube-content-engine) | Bi-weekly multi-source YouTube outlier research (YouTube, X, Reddit, HN, Substack), multi-agent fact-checking, plain-English scriptwriting, readability auditing, and Google Docs export. |
 
 ## Everyday AI Skills
 

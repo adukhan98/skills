@@ -1,0 +1,64 @@
+{
+  "default_output_root": "~/Desktop/Content Research",
+  "topic_history_path": "~/Desktop/Content Research/topic-history.json",
+  "default_video_count": 12,
+  "min_video_count": 10,
+  "max_video_count": 15,
+  "pillar_mix_for_12": {
+    "Pillar 1: Production AI Workflows & Builds": 4,
+    "Pillar 2: Evidence-Backed AI & Mind Essays": 3,
+    "Pillar 3: Live Experiments, Audits & Stories": 3,
+    "Pillar 4: Career Reality & Builder Roadmaps": 2
+  },
+  "treg_budget_cap_usd": 1.00,
+  "youtube_channels": [
+    { "key": "AlexFinnOfficial", "param": "handle", "value": "AlexFinnOfficial", "url": "https://www.youtube.com/@AlexFinnOfficial" },
+    { "key": "TinaHuang1", "param": "handle", "value": "TinaHuang1", "url": "https://www.youtube.com/@TinaHuang1" },
+    { "key": "PeterYangYT", "param": "handle", "value": "PeterYangYT", "url": "https://www.youtube.com/@PeterYangYT" },
+    { "key": "GregIsenberg", "param": "handle", "value": "GregIsenberg", "url": "https://www.youtube.com/@GregIsenberg" },
+    { "key": "EricWTech", "param": "handle", "value": "EricWTech", "url": "https://www.youtube.com/@EricWTech" },
+    { "key": "rileybrownai", "param": "handle", "value": "rileybrownai", "url": "https://www.youtube.com/@rileybrownai" },
+    { "key": "nicksaraev", "param": "handle", "value": "nicksaraev", "url": "https://www.youtube.com/@nicksaraev" },
+    { "key": "nateherk", "param": "handle", "value": "nateherk", "url": "https://www.youtube.com/@nateherk" },
+    { "key": "JeffSu", "param": "handle", "value": "JeffSu", "url": "https://www.youtube.com/@JeffSu" },
+    { "key": "UCelfWQr9sXVMTvBzviPGlFw", "param": "channelId", "value": "UCelfWQr9sXVMTvBzviPGlFw", "url": "https://www.youtube.com/channel/UCelfWQr9sXVMTvBzviPGlFw" },
+    { "key": "matthew_berman", "param": "handle", "value": "matthew_berman", "url": "https://www.youtube.com/@matthew_berman" },
+    { "key": "itsnextwork", "param": "handle", "value": "itsnextwork", "url": "https://www.youtube.com/@itsnextwork" },
+    { "key": "aishwaryasrinivasan", "param": "handle", "value": "aishwaryasrinivasan", "url": "https://www.youtube.com/@aishwaryasrinivasan" },
+    { "key": "RobShocks", "param": "handle", "value": "RobShocks", "url": "https://www.youtube.com/@RobShocks" },
+    { "key": "CuttingEdgeSchool", "param": "handle", "value": "CuttingEdgeSchool", "url": "https://www.youtube.com/@CuttingEdgeSchool" }
+  ],
+  "youtube_outlier_search_queries": [
+    "AI coding agent workflow real production",
+    "Claude Code OR Antigravity OR Codex workflow",
+    "AI software engineering career truth",
+    "AI makes you dumber OR brain OR learning study",
+    "AI agent harness OR evals OR MCP explained"
+  ],
+  "reddit_subreddits": [
+    "ClaudeAI",
+    "LocalLLaMA",
+    "ExperiencedDevs",
+    "SideProject",
+    "n8n",
+    "vibecoding"
+  ],
+  "x_search_queries": [
+    "Claude Code workflow OR harness",
+    "AI agents production broke OR lessons",
+    "software engineering AI hiring OR junior",
+    "Antigravity OR Codex OR Grok Build",
+    "AI study developers learning OR cognitive"
+  ],
+  "web_substack_queries": [
+    "site:substack.com software engineering AI agents 2026 OR 2027",
+    "site:arxiv.org AI coding developers skill OR cognitive OR agents",
+    "AI developer hiring report OR labor market study",
+    "AI coding agent benchmark OR postmortem OR outage"
+  ],
+  "hn_queries": [
+    "AI coding agent",
+    "Claude Code",
+    "software engineering AI"
+  ]
+}
