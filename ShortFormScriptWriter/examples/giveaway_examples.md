@@ -1,10 +1,10 @@
-# Golden Giveaway Script Examples (Track B: G1–G6)
+# Golden Giveaway Script Examples (Track B: All 6 Skeletons G1–G6)
 
-Notice how **every single promised item is spoken in full** (Zero-Shortcut Count Rule), technical terms stay intact and clear, and the ManyChat keyword CTA feels natural and high-value.
+Every example below enforces the **Zero-Shortcut Count Rule** (all `N` promised items spoken in full), keeps technical terms intact and clear, and includes the exact **`## Resources & Links`** footer.
 
 ---
 
-## Example 1 (G1 — Complete Numbered Bundle: 6 of 6 Spoken)
+## Example 1 (`G1` — Complete Numbered Bundle: 6 of 6 Spoken)
 ### 6 Free Claude Code Skills for People Who Can't Animate
 - **On-Screen Text Hook:** `6 FREE CLAUDE SKILLS FOR PEOPLE WHO CAN'T ANIMATE.`
 - **Keyword:** `ANIMATE` | **Runtime:** ~50s
@@ -25,9 +25,12 @@ Six: **`manim_skill`** — clean math and technical diagram animations.
 
 Comment **"ANIMATE"** and I'll DM you all six free GitHub repos.
 
+## Resources & Links (Keyword: `ANIMATE`)
+- [6 Free Animation Skills Thread (@theoardley)](https://x.com/theoardley/status/2126970583237669216)
+
 ---
 
-## Example 2 (G2 — Expensive Barrier Smashed for Free)
+## Example 2 (`G2` — Expensive Barrier Smashed for Free)
 ### Cut Your Claude Code Token Bill by 60–90% With 1 Open-Source Binary (`RTK`)
 - **On-Screen Text Hook:** `CUT YOUR CLAUDE CODE TOKEN BILL BY 80% (FREE).`
 - **Keyword:** `TOKEN` | **Runtime:** ~45s
@@ -43,11 +46,14 @@ It's called **RTK** — **Rust Token Killer**.
 Every time your coding agent runs `npm test` or `git diff`, hundreds of lines of noisy text flood your context window. You pay for every single line.
 RTK sits in front of your terminal as one tiny binary with zero dependencies. It filters out the noise *before* Claude ever sees it.
 
-Comment **"TOKEN"** right now and I'll DM you the RTK GitHub repo — plus the setup guide.
+Comment **"TOKEN"** right now and I'll DM you the RTK GitHub repo plus the setup guide.
+
+## Resources & Links (Keyword: `TOKEN`)
+- [10 Token-Saving Repos / RTK (@DeRonin_)](https://x.com/DeRonin_/status/2045451536428388496)
 
 ---
 
-## Example 3 (G3 — I Tested 50+ -> Top 5)
+## Example 3 (`G3` — I Tested 50+ -> Top 5)
 ### I Tested 50+ Viral Claude Code Skills — These Are the Only 5 Worth Installing
 - **On-Screen Text Hook:** `I TESTED 50+ CLAUDE SKILLS. ONLY KEEP THESE 5.`
 - **Keyword:** `TOP5` | **Runtime:** ~50s
@@ -67,9 +73,44 @@ Five: **`igotchu`** — runs a real `/hard-audit` security probe against your ru
 
 Comment **"TOP5"** and I'll DM you all five GitHub links plus the exact one-line install commands.
 
+## Resources & Links (Keyword: `TOP5`)
+- [igotchu (/hard-audit) on GitHub](https://github.com/abhijeeth12/igotchu)
+- [Top Claude Skills Thread (@kloss_xyz)](https://x.com/kloss_xyz/status/2094462246049521985)
+
 ---
 
-## Example 4 (G5 — Mid-Roll Keyword Drop Arbitrage)
+## Example 4 (`G4` — Proprietary Edge / Complete 11-Rule Prompt Suffix)
+### The 11-Rule Prompt Suffix That Makes AI Build Elite Websites in One Shot
+- **On-Screen Text Hook:** `ADD THESE 11 RULES TO THE END OF EVERY UI PROMPT.`
+- **Keyword:** `RULES` | **Runtime:** ~55s
+
+**[SCRIPT]**
+If you want **Claude Code** or **Codex** to build a website that actually looks expensive in one shot, stop writing longer descriptions.
+Just paste these 11 rules at the end of your prompt.
+
+[BEAT]
+
+[EDITOR: Rapid checklist 1–11 ticking onto screen over a Before/After UI glow-up]
+One: No decorative labels, badges, or extra buttons.
+Two: No italics in headings.
+Three: One sans-serif for body text and one typeface for every heading.
+Four: Stick to a few consistent font sizes.
+Five: Keep card titles smaller than section headings.
+Six: Use 400 weight for body text, and 400 or 500 for headings.
+Seven: Bigger type needs tighter letter spacing.
+Eight: Tight line height on large headings.
+Nine: Balance wrapped headings so no single word sits alone on the last line.
+Ten: Put generous spacing between sections.
+Eleven: Use high-quality, real photos.
+
+Comment **"RULES"** and I'll DM you the copy-paste prompt block.
+
+## Resources & Links (Keyword: `RULES`)
+- [11 Anti-Slop UI Rules (@Voxyz_ai)](https://x.com/Voxyz_ai/status/2128595139673145759)
+
+---
+
+## Example 5 (`G5` — Mid-Roll Keyword Drop Arbitrage)
 ### Reverse-Engineer ANY Viral Video Directly Inside Claude Code (`rea-video`)
 - **On-Screen Text Hook:** `REVERSE-ENGINEER ANY VIRAL VIDEO INSIDE CLAUDE CODE.`
 - **Keyword:** `REVERSE` | **Runtime:** ~45s
@@ -85,3 +126,31 @@ You just drop in a reference video you love, and your agent extracts the exact p
 
 Then you swap in your own product, examples, and voice to script original brand videos in minutes instead of guessing.
 Comment **"REVERSE"** and I'll DM you the GitHub repo and exact prompt.
+
+## Resources & Links (Keyword: `REVERSE`)
+- [rea-video Skill (@grok)](https://x.com/grok/status/2119863956791996658)
+
+---
+
+## Example 6 (`G6` — Inverted Paradox + Named System)
+### Turn Bloated `AGENTS.md` Files Into Real Executable Lints & Tests (1 Prompt)
+- **On-Screen Text Hook:** `DELETE HALF YOUR AGENTS.MD — USE THIS PROMPT INSTEAD.`
+- **Keyword:** `CLEAN` | **Runtime:** ~45s
+
+**[SCRIPT]**
+The best way to upgrade your `CLAUDE.md` or `AGENTS.md` isn't adding more rules.
+It's deleting half of them with this one audit prompt.
+
+[BEAT]
+
+[EDITOR: Long bloated markdown file shrinking into crisp ESLint rules, types, and unit tests]
+Here is the problem with long markdown instruction files: LLMs forget prose rules halfway through a big session.
+Do you know what an AI agent can *never* ignore? A failing compiler error, a strict lint rule, or a red unit test.
+
+This audit prompt scans every unstructured markdown doc in your repo and replaces as many English rules as possible with real **executable code, types, lints, and tests**.
+Shorter file. Smarter agent. Zero forgotten rules.
+
+Comment **"CLEAN"** and I'll DM you the exact copy-paste prompt.
+
+## Resources & Links (Keyword: `CLEAN`)
+- [Docs-to-Executable-Code Audit Prompt (@poteto)](https://x.com/poteto/status/2128588940176916807)

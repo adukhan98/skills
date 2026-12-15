@@ -17,7 +17,7 @@ Turn any rough draft, hot take, or resource/repo into a high-retention, filming-
 - **Voice, ICP & Guardrails:** Read [references/voice_and_icp.md](./references/voice_and_icp.md) for the unifying persona (Forward Deployed Engineer + ex-PM + Builder), algorithmic ICP (`a2`), ESL-friendly spoken English rules, and hard boundaries.
 - **Core Viral Skeletons (`S1–S12`):** Read [references/skeletons_core.md](./references/skeletons_core.md) when the input is an opinion, mental model, career take, AI concept explainer, satire skit, or weekend build.
 - **Giveaway Skeletons (`G1–G6`):** Read [references/skeletons_giveaway.md](./references/skeletons_giveaway.md) when the input is a free tool, GitHub repo, prompt, skill, or curated resource list with a comment-DM trigger.
-- **Golden Examples:** Consult [examples/core_examples.md](./examples/core_examples.md) or [examples/giveaway_examples.md](./examples/giveaway_examples.md) to match exact cadence, `[BEAT]` pacing, and `[EDITOR: ...]` cues.
+- **Golden Examples:** Consult [examples/options_output_example.md](./examples/options_output_example.md) for the Step-2 options picker format, and [examples/core_examples.md](./examples/core_examples.md) or [examples/giveaway_examples.md](./examples/giveaway_examples.md) to match exact cadence, `[BEAT]` pacing, `[EDITOR: ...]` cues, and `## Resources & Links` footers.
 
 ---
 
