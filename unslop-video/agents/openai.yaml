@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop Video"
+  short_description: "Review cuts for story, motion, timing and sound"
+  default_prompt: "Use $unslop-video to review my edit with sound and suggest the smallest changes that improve each cut."
