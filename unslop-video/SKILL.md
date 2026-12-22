@@ -1,120 +1,44 @@
 ---
 name: unslop-video
-description: Edit or critique video sequences cut by cut with sound, including story pacing, comic pauses, demo structure, eye trace, motion continuity, transitions, color focus and sound bridges. Use for rough cuts, timeline revisions and shot planning.
+description: Review rough cuts with sound, plan precise video edits and execute approved revisions. Use when a reel, demo, essay or cinematic sequence drags, feels overedited, loses the eye or sounds out of sync, or for cut-by-cut reference analysis. Covers timing, story, transitions and sound. Skip for transcription alone, format conversion or unrelated script copy.
 ---
 
 # Unslop Video
 
-Watch the requested span at normal speed with sound before scrubbing. If a source fails, flag it and keep going. Identify any missing audio or picture. For scripts and boards, describe proposed choices as plans.
+Decide what the viewer should notice, understand or feel next. Prefer the smallest change that gets them there. A face thinking, a readable product state or a sound dying away can be the action. If the cut already works, say what to protect.
 
-## At each join
+## Choose the right deliverable
 
-1. Finish the sentence “By the end of A, I expect ___.” Find the last useful change in A and the first useful change in B. Include movement before contact and reaction after it. Check the preceding and following shots for a pattern.
-2. Compare the outgoing and incoming frames. Point to the eye target on each, its direction, speed and size. Listen across the boundary for the first cue, strongest accent and decay. Which arrives first, the sound, the look, the picture or the consequence?
-3. Try the simplest version. Bypass one effect, play straight through, close the gap or restore the handles. Compare at matched loudness in context. State what becomes harder to follow, feel or anticipate. If nothing is lost, favor the simpler version. Label predictions when you cannot actually audition a change.
-4. Fix the specific failure below. Replay with sound. Use picture alone to check gaze and sound alone to count events. Resolve conflicts by protecting the intended meaning, then physical continuity, then musical polish. Keep deliberate ruptures that serve the scene.
+- **Review or reference study.** Give findings only. For each requested example, compare both sides, identify what draws us across, explain why it works, what removal costs, when to skip it and the symptom to look for elsewhere. Flag inaccessible items individually and continue. Distinguish a demonstrated choice from your adaptation.
+- **Edit request.** Inspect first. Present a timecoded plan and **stop for approval** before changing a timeline, mixing new assets or rendering anything, including previews and A/B variants. “Edit this”, urgency and creative discretion still call for a plan. Ask one focused question about proceeding. Read-only playback, frame inspection and measurement are fine.
+- **Approved changes or explicit “render now / skip the plan”.** Carry out that scope directly. Do not ask again. If only part was approved, limit work to it. Preserve originals and deliver a separate revision. If execution is unavailable, state the obstacle and give the usable decisions.
+- **Script, board or notes only.** Work in named beats or supplied times. Label proposed timing. Never manufacture source frames, shot coverage, audience reactions or listening results.
 
-For review notes, lead with the timecode, A → B and the smallest useful change. Explain what pulls us across, what removal costs and when to leave it alone. Mark good holds as keepers. Give frame offsets only with known timing. For an edit request, apply and verify the changes within scope.
+## Read the sequence before fixing a cut
 
-## Pacing and story
+1. Play the requested span at normal speed with sound where possible. For long pieces map the story turns, then inspect joins with their setup and aftermath. For every-cut requests account for every boundary. Distinguish continuous playback, sampled frames, heard audio and transcript-only evidence. A visible waveform cannot tell you how something sounds.
+2. Identify the promise, turn and payoff. If the payoff is missing, fix shot selection or order first. In a reel, preserve the speaker's thought and the listener's response. In a demo, show the initial problem, action and verifiable changed state. In a scene, protect viewpoint, geography and when we learn something. Never fabricate a reaction, product result, causal link or comparison.
+3. At each relevant join, find **A’s last useful change → B’s first useful change**. What does A make the viewer expect? Where are their eyes in each frame? Check position, size, screen direction and travel over equal time. Listen for the cue, attack, strongest moment and tail. Can a sound from B draw us in early (J-cut), or A finish over B (L-cut), without changing who said or did what?
+4. Test removal in context. Imagine the plain join, then compare with and without the choice when available and authorized. Match listening levels. Would we lose meaning, orientation, an audible event or time to read? Does a pause change the line? Separate predictions from tests performed. Never claim an A/B from a single version.
 
-### 01 · Compress a familiar action
+## Decide what earns a change
 
-[Andrew](https://www.youtube.com/watch?v=pdLEHfkwgV8&t=43s) · The paper timeline leads into the mug montage at 0:55. Equal shot lengths are a starting exercise.
+Choose the relevant example in [the 16 editing studies](references/choices.md) when diagnosing a problem. Each includes the reference, a transferable test and an exception. No need to open external links to apply them.
 
-When you can predict several shots in advance, keep one change of state per shot. Reach into cupboard → take floral mug → set down → pour → sip. Carry the mug or the hand’s path across angles. The clink and liquid supply missing work. Restore every step and the routine drags. Lose the recognizable object and it becomes a collection of inserts. Keep repetitions that teach a technique, establish effort or build suspense.
+- **Pacing and story, 01–05.** Compress repeated work. Time the action's arrival. Break an established rhythm for a joke. Protect a meaningful pause. Make one feature motivate the next.
+- **Motion and focus, 06–11.** Motivate the look. Match an eye target. Carry velocity before settling for type. Protect detail in light. Verify identity. Separate distracting color from brightness.
+- **Sound, 12–16.** Test effects alone when stems exist. Let location sound take over. Keep a pulse for decorative accents. Let the tail ring. Count physical events across angles.
 
-### 02 · Land the action on the beat
+When choices compete, protect truth and intelligibility, then attention and physical sync, then style. Try a hold, subtraction, trim, reordering or sound adjustment before adding motion. Require a specific reason for a push, caption animation, flash, overlay or hit. If the subject already moves or the audience is reading, leave the frame quiet unless a change guides them to something they would miss. Avoid repeating a treatment just because another beat used it.
 
-[Tim Runia](https://www.youtube.com/watch?v=dhpazqW_OaU&t=529s) · The desk and eyebrows demonstrate two possible accents.
+## Make the notes executable
 
-When the timeline lines up but the gesture feels late, mark the desk arrival or eyebrow lift in B. Back up by its actual wind-up to find the cut out of A. Let the movement in A point into that preparation. Starting B on the drum hit makes the gesture chase the music. Cut directly on the beat when the new image itself is the surprise.
+Lead with the highest-impact decision. For a short plan, a compact list works. For dense edits, use a table with **source time / A → B / keep or change / picture and sound / reason and check**. Include the proposed runtime when known. Identify essential fixes and good holds. Group routine repetitions unless the user wants each cut. No quota of changes.
 
-### 03 · Let the performer break the pattern
+- Name the timebase once, usually elapsed source time from file start. Separate source and revised times after trims. Respect locked tracks, natural speech, available handles and downstream captions. If a shot needs six frames of preparation, start it six frames before the accent only if the outgoing information survives. Consider a split edit. If the reveal itself is the accent, cut on it.
+- Use measured timestamps for variable frame rate. Give frame numbers only with a known origin and frame mapping. State the convention for exact trims, e.g. zero-based, start included and end excluded. With a mixed master, identify a suspect sound and what to test. Do not promise isolated control of overlapping sources.
+- For an uncertain local seam, optionally run `python3 scripts/inspect_cut.py "clip.mp4" --at 12.40 --radius 0.3` from this skill folder, with FFmpeg and FFprobe installed. Omit the time for stream metadata. It prints file-relative frame times, proxy brightness changes and 10 ms audio peaks for the first picture and audio streams. Confirm candidates by looking and listening. A peak need not be the onset. Do not use a proxy as proof of a color grade.
 
-[Sleepy Charlie](https://www.youtube.com/watch?v=D6N_0QChktI&t=137s) · The clothes gag arrives around 2:45, after the room tour establishes its pace.
+## Verify an approved edit
 
-If the joke passes like another item, establish a predictable naming rhythm. Shelf objects change with each label → the clothes stay in view while the speaker revises the label twice. Hold through the uncertainty, then resume the list. Cutting away on the first correction deprives the viewer of time to doubt the speaker. Skip the extra hold when an immediate visual contradiction supplies the laugh.
-
-### 04 · Test the pause for meaning
-
-[Tommy DeWitt](https://www.youtube.com/watch?v=o1kDjW1xXSQ&t=520s) · The trail footage holds through the effort of speaking.
-
-If difficult news sounds unusually tidy, close the pause, then restore it. On the trail, disappointment → breath and a shaky hold → pride. The delay lets the second thought form in front of us. Without it, the speaker sounds prepared. Keep room tone and visible effort. Trim a gap when both versions imply the same intention and no reaction develops.
-
-### 05 · Make one feature create the next problem
-
-[Y Combinator](https://www.youtube.com/watch?v=v12aSIZIXUs&t=2001s) · The supplied chapter covers platform formats. See the [hands-free Spotify demo at 35:42](https://www.youtube.com/watch?v=v12aSIZIXUs&t=2142s). The riff continues under the request to halve the volume.
-
-If two demo steps can swap places without consequence, let A produce a small obstacle that B visibly or audibly resolves. Start a song → it overwhelms the conversation → a voice command lowers it → speech becomes clear. Keep the command intelligible. Normalize the song too early and the command has no job. Use independent examples for unrelated capabilities. Never imply a capability the product lacks.
-
-## Motion and visual focus
-
-### 06 · Give the camera a reason to turn
-
-[Herman Huang](https://www.youtube.com/watch?v=FZS0olGLPIw&t=65s) · The phone reveal pairs a turn with sound cues. Try pre-lapping a cue as a variation.
-
-When a pan feels arbitrary, freeze just before it. Can you predict the destination? Try an offscreen cue, a glance, then follow the turn to the phone. Keep enough of the face to register the response. Remove the glance and the move can feel like a search. Let the camera lead when the audience should discover something before the character.
-
-### 07 · Give the eye a fixed point
-
-[Karl Shakur](https://www.youtube.com/watch?v=CWb6ldBOhNE&t=184s) · The red guide in the timeline ties the bus wheel to a smaller vehicle’s wheel.
-
-When a fast sequence becomes hard to track, overlay the outgoing tire and incoming wheel. Match center and apparent diameter against one guide. Check the frames immediately on either side for drift. The surroundings can change because the eye already knows where to look. Without alignment, each insert costs a fresh search. Break the match if it falsely implies identity or hides geography.
-
-### 08 · Match speed before slowing to read
-
-[HOBO Ae](https://www.youtube.com/watch?v=rLU8DswsFwc&t=172s) · The graph editor shows retiming under a steady instrumental. The [opening preview](https://www.youtube.com/watch?v=rLU8DswsFwc&t=0s) holds text before the fast run. Slowing for a later title is an application.
-
-When a ramp seems to snag, step through equal frame counts on both sides. Compare how far a clear edge travels across the screen, including camera motion. A fast exit needs a compatible entrance. Ease down once B owns the gaze and let a title sit long enough for a first read. A stop at the seam kills momentum. Constant speed under type can bury it. Keep a hard stop for a deliberate impact.
-
-### 09 · Leave detail in a flash
-
-[aaronWORLDD](https://www.youtube.com/watch?v=XWalJh17XPQ&t=248s) · The opacity demonstration preserves a faint profile at peak exposure.
-
-If the viewer loses the face, compare the last dark frame, peak and recovery. Try off-white at zero → roughly 80–90% → zero on adjacent frames, then adjust for exposure. A trace of the cheek connects the two sides. Opaque white can look like a missing frame. Bypass the flash if no light or dramatic event motivates it, or flashing would hinder accessibility.
-
-### 10 · Preserve identity through a change
-
-[Creative Mind new journey](https://www.youtube.com/watch?v=tsGB-DIwZbo&t=316s) · The creator prepares side-view F1 references. The overlay test below applies that setup to an edit.
-
-When a before/after reads as a replacement, overlay damaged and repaired views. Register the chassis, cockpit and fixed body edges before checking the wheels that actually moved. Keep viewpoint, scale and markings consistent. Misregistration makes the viewer evaluate the camera shift instead of the repair. Show a separate angle when the purpose is to reveal different geometry. Preserve honest differences.
-
-### 11 · Quiet competing colors
-
-[Andrew](https://www.youtube.com/watch?v=RNwucCAbc-Q&t=186s) · The grading demonstration reduces color boost before isolating red with Hue vs Sat.
-
-If a viewer notices the background first, compare the target at the end of A with the first saturated patch in B. Ease competing hues down, then restore the chosen red selectively. Check skin and adjacent shots. Without separation, an incidental patch can steal the cut. Skip selective grading when several colors encode information or the real distraction is brightness.
-
-## Sound design
-
-### 12 · Solo the effects
-
-[Tim Runia](https://www.youtube.com/watch?v=JOm_EqBoW0M&t=584s) · The effects-only hook separates sweeps, clicks and impacts.
-
-When every edit shouts, mute music and voice. Follow the headphone lift into contact, then the next graphic. Identify what each rise predicts, each hit confirms and each tail carries. Remove doubles and listen again in the mix. Without a useful rise the hit can feel unprepared. Without a redundant hit the real contact gets clearer. Leave quiet movements bare when added weight would misrepresent them.
-
-### 13 · Hand the rhythm to the location
-
-[Christopher Balladarez](https://www.youtube.com/watch?v=MrDjaN-Fos0&t=286s) · The horseback sequence demonstrates relative silence.
-
-When the score makes every shot feel equally important, let it recede as the horses approach. Calls, hoofbeats and passing feet take over before the music returns. Keep the air between impacts. A continuous score masks distance and texture. Muting everything loses the place. Keep or duck the score if location sound cannot sustain the scene.
-
-### 14 · Keep a shared pulse across uneven pictures
-
-[Skymography](https://www.youtube.com/watch?v=c0YINYT4Ozw&t=777s) · The timeline demonstration offsets the last sound by one frame.
-
-If a montage stutters only with audio on, tap the repeated clicks without watching. Compare the final interval to the others. In the example, seven clicks are spaced about 0.20 seconds apart after a one-frame correction. Moving the last click back onto the early picture cut would create a false acceleration. Keep literal sync for visible contacts, speech and instrument strikes.
-
-### 15 · Let only the ending ring
-
-[Gaku Lange](https://www.youtube.com/watch?v=x7DITSVQChM&t=416s) · Compare the abrupt music stop around 6:57 with the ringing version around 7:38.
-
-If a musical phrase dies at the cut, split the last useful sound onto a reverb track or automate its send. Leave the attack dry and carry the decay under B. Compare dry cutoff, full wash and tail only. The first chops the phrase, the second can soften its attack. Shorten the return before the next word. Keep a dry stop for interruption or a joke.
-
-### 16 · Count events, not angles
-
-[Elliott Sauvage](https://www.youtube.com/watch?v=1SzotB2c7m8&t=646s) · The [three-section pass at 11:35](https://www.youtube.com/watch?v=1SzotB2c7m8&t=695s) follows the whoosh overview.
-
-If one pass sounds like three arrivals, follow approach → closest view → departure as one continuous sound. Begin before the first visible rush, put the strongest point at closest passage and let the tail leave across the last angle. Several layers can form one envelope. Restarting at each cut implies repeated action. Reset when time jumps, the event repeats or the listening position deliberately changes.
-
+Decode the delivered file. Check requested duration, dimensions, frame rate or cadence, tracks and sync. Inspect both sides of changed joins, the final frame and audio tail. Replay in context at normal speed with sound. Check muted readability for demos and count events audio-only when relevant. Check first and last cues after ripple changes. Compare with the approved plan, correct deviations within scope, then report what changed, what was checked and any limitations. Only provide a render link when the file exists.
