@@ -1,4 +1,0 @@
-interface:
-  display_name: "Handoff"
-  short_description: "Preserve state at any workflow phase"
-  default_prompt: "Use $handoff to capture the current state for a fresh Codex task."
