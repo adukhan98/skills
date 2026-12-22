@@ -1,4 +1,0 @@
-interface:
-  display_name: "TDD"
-  short_description: "Run red-green-refactor during a build"
-  default_prompt: "Use $tdd to implement this behavior with a red-green-refactor loop."
