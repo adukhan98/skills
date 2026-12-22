@@ -1,170 +1,63 @@
 <div align="center">
 
-# Codex Skills
+<sub>ADNAAN KHAN &nbsp; / &nbsp; CODEX SKILLS</sub>
 
-**A small skill library for turning vague ideas into reviewed, verified software.**
+# From first idea to final cut
 
-<img alt="Codex ready" src="https://img.shields.io/badge/Codex-ready-111827?style=flat-square">
-<img alt="23 skills" src="https://img.shields.io/badge/skills-23-2563EB?style=flat-square">
-<img alt="Local first" src="https://img.shields.io/badge/workflow-local--first-059669?style=flat-square">
+Four skills I use to sharpen prompts, research YouTube videos, write short scripts, and review edits with sound.
+
+[**Browse skills**](#the-skills) &nbsp; · &nbsp; [**Install**](#install-in-codex) &nbsp; · &nbsp; [**Try a prompt**](#one-idea-four-prompts)
 
 </div>
 
-The build workflow has one default path:
+---
 
-```text
-brainstorm -> spec -> tickets -> build -> review
+## The skills
+
+| Start with | Pick a skill | What you get |
+| :--- | :--- | :--- |
+| A vague ask | [**Delusional**](./delusional/SKILL.md) | Three rewrites of the same prompt at rising levels of ambition. Each one spells out how to check the result. |
+| A YouTube channel | [**YouTube Content Engine**](./youtube-content-engine/SKILL.md) | A batch of 10–15 ideas based on unusually strong performers, a publishing calendar, and fact-checked scripts for Google Docs. |
+| A voice note, link, or draft | [**ShortFormScriptWriter**](./ShortFormScriptWriter/SKILL.md) | Two or three hooks to choose from, then a script for a Reel, TikTok, or Short with pauses and editing cues. |
+| A rough cut | [**Unslop Video**](./unslop-video/) | Timecoded notes on where to trim, where to hold, and how sound carries a cut. You can approve a plan for a separate revision. |
+
+## Install in Codex
+
+With Git and Node.js installed, run this in your terminal to add **Unslop Video** across projects.
+
+```sh
+npx skills add adukhan98/skills --skill unslop-video --agent codex --global
 ```
 
-Use `$flow` when you want Codex to run the whole process or resume from work that already exists:
+To install another skill, replace `unslop-video` with `delusional`, `youtube-content-engine`, or `ShortFormScriptWriter`. Open a new Codex session and type `$` followed by the skill name.
 
-```text
-Use $flow to take this vague idea through shape, spec, tickets, build, and review: <idea>
-```
+> [!NOTE]
+> **YouTube Content Engine** is set up for my channel. Review the [sources, output paths, and budget](./youtube-content-engine/references/sources-config.json) before your first run. Live research uses paid `treg` calls. Google Docs export requires an authenticated `gdrive` CLI.
 
-## The Process
+## One idea, four prompts
 
-```mermaid
-flowchart LR
-    Idea["Vague idea"] --> Shape["1. $shape<br/>Brainstorm + interview"]
-    Shape --> Spec["2. $spec<br/>Build contract"]
-    Spec --> Tickets["3. $tickets<br/>Implementation issues"]
-    Tickets --> Build["4. $build<br/>Implement tickets"]
-    Build --> Review["5. $build<br/>Code review + verification"]
-    Review -->|"Pass"| Done["Verified result"]
-    Review -->|"Implementation finding"| Build
-    Review -->|"Requirement changed"| Shape
-```
+Imagine you’ve built an AI agent that books the same meeting twice. Here’s how I’d approach that story. Each prompt works on its own.
 
-`$flow` is the wrapper around the sequence, not a sixth phase. It inspects the current state and starts at the first incomplete phase.
+#### 01 &nbsp; / &nbsp; Raise the bar
 
-## Five Phases, Four Skills
+> Use `$delusional` to rewrite “Explain why my AI agent booked the same meeting twice.” What would it take to prove the cause?
 
-| Phase | Skill | What happens |
-| --- | --- | --- |
-| 1. Brainstorm | [`$shape`](./shape) | Codex inspects known facts, then grills you one important decision at a time and records a confirmed brief. |
-| 2. Spec | [`$spec`](./spec) | The confirmed brief becomes the canonical product and technical specification. |
-| 3. Tickets | [`$tickets`](./tickets) | The spec becomes one or more ready issues with acceptance criteria, dependencies, and verification. |
-| 4. Build | [`$build`](./build) | Codex implements ready tickets and uses [`$tdd`](./tdd) when a test-first loop is useful. |
-| 5. Review | [`$build`](./build) | Codex reviews spec compliance and code quality, fixes findings, and reruns the real checks. |
+#### 02 &nbsp; / &nbsp; Find the angle
 
-Review stays inside `$build` because every implementation should be reviewed. There is no extra review command to remember.
+> Use `$youtube-content-engine` to research videos about AI agents failing in production. Which ones beat their channel’s usual views? Show me the evidence and pitch an angle those videos missed.
 
-## Helpers, Not Phases
+#### 03 &nbsp; / &nbsp; Write the opening
 
-These skills are available when the core process needs extra evidence or continuity. They are never mandatory stops.
+> Use `$ShortFormScriptWriter` to turn this into a 30-second Reel. I have a screen recording of two identical calendar invites. Give me three hooks before you write the script.
 
-| Skill | Use it when |
-| --- | --- |
-| [`$map`](./map) | The project is unusually large and the unresolved decisions cannot fit one shaping pass. |
-| [`$research`](./research) | A decision depends on current documentation, APIs, standards, papers, or source code. |
-| [`$prototype`](./prototype) | A product or technical decision must be seen or run before it can be settled. |
-| [`$tdd`](./tdd) | A build ticket has a valuable automated behavior seam for red, green, and refactor. |
-| [`$handoff`](./handoff) | Work must pause or move to another Codex task or agent. |
+#### 04 &nbsp; / &nbsp; Check the reveal
 
-The helper returns its evidence to the active phase. The main sequence does not change.
+> Use `$unslop-video` to watch the attached cut with sound. Can you spot the second invite before I say “twice”? Tell me exactly where to hold the shot or move the line.
 
-## Tickets Can Live Anywhere
+---
 
-`$tickets` keeps the same issue contract regardless of destination:
+<div align="center">
 
-- local Markdown files by default;
-- GitHub Issues when explicitly requested;
-- Linear or another tracker when explicitly requested and available.
+[Script examples](./ShortFormScriptWriter/examples/core_examples.md) &nbsp; · &nbsp; [Research protocol](./youtube-content-engine/references/deep-research-protocol.md) &nbsp; · &nbsp; [Editing guide](./unslop-video/README.md)
 
-A small spec can produce one ticket. A larger spec becomes a dependency-aware set that `$build` works from the unblocked frontier.
-
-## Start From What Already Exists
-
-The workflow does not force busywork:
-
-- A vague idea starts at `$shape`.
-- A confirmed brief starts at `$spec`.
-- A ready spec starts at `$tickets`.
-- Existing issues start at `$build`.
-- An existing implementation starts at the review phase in `$build`.
-
-## Other Skills
-
-| Skill | What it does |
-| --- | --- |
-| [`goalstorm`](./goalstorm) | Turns a defined outcome into disjoint parallel-agent ownership, synthesis, and verification. |
-| [`copywriting`](./copywriting) | Writes and rewrites social, product, email, and repository copy in my voice. |
-| [`delusional`](./delusional) | Rewrites a prompt into three more ambitious versions (Stretched, Bold, Delusional), each with an outside check, and asks which to run. |
-| [`youtube-content-engine`](./youtube-content-engine) | Bi-weekly multi-source YouTube outlier research (YouTube, X, Reddit, HN, Substack), multi-agent fact-checking, plain-English scriptwriting, readability auditing, and Google Docs export. |
-
-## Everyday AI Skills
-
-Nine skills for anyone who uses an AI assistant. No coding needed. Each one fixes a habit that makes AI answers feel more reliable than they are.
-
-| Skill | Use it when | What it does |
-| --- | --- | --- |
-| [`clean-ending`](./clean-ending) | Every reply ends with "Want me to...?" | Ends the reply when the answer is done. No offers, teasers, or sign-offs. |
-| [`pushback`](./pushback) | The assistant agrees with everything you say | Argues against your idea first, then gives an honest verdict and the cheapest way to test it. |
-| [`source-check`](./source-check) | An answer has sources you have not clicked | Opens each source, quotes the exact line behind each claim, and flags what is not there. |
-| [`memory-audit`](./memory-audit) | You wonder what the assistant has saved about you | Lists what it can see about you, flags sensitive items, and says what to delete. |
-| [`fresh-start`](./fresh-start) | It keeps repeating a mistake you already corrected | Turns the stuck chat into one clean brief to paste into a new chat. |
-| [`confidence-check`](./confidence-check) | Every answer sounds equally certain | Labels claims sure, likely, or guess, and names what to verify first. |
-| [`sound-like-me`](./sound-like-me) | A draft sounds like AI wrote it | Learns your voice from a few samples and writes in it. |
-| [`interview-first`](./interview-first) | Answers come back generic | Asks a few sharp questions before starting, then uses your answers. |
-| [`tutor`](./tutor) | You want to learn it, not have it done | Gives hints and questions and leaves the answer to you. |
-
-These are plain `SKILL.md` folders, so they work in any assistant that supports skills.
-
-**Claude app.** Zip the folder for the skill you want, then upload the ZIP under Customize > Skills. Code execution must be turned on in settings.
-
-```bash
-zip -r pushback.zip pushback
-```
-
-**Claude Code or Codex.** Copy the folders into your skills directory:
-
-```bash
-DEST="$HOME/.claude/skills"   # Codex: "$HOME/.codex/skills"
-mkdir -p "$DEST"
-
-for skill in clean-ending pushback source-check memory-audit fresh-start confidence-check sound-like-me interview-first tutor; do
-  if [ -e "$DEST/$skill" ]; then
-    echo "skip existing: $skill"
-  else
-    cp -R "$skill" "$DEST/"
-  fi
-done
-```
-
-Then ask for one by name: "use the pushback skill on this plan".
-
-## Install
-
-Clone the repository:
-
-```bash
-git clone https://github.com/adukhan98/skills.git
-cd skills
-```
-
-Install the full build workflow without overwriting existing copies:
-
-```bash
-DEST="$HOME/.codex/skills"
-mkdir -p "$DEST"
-
-for skill in flow shape map research prototype spec tickets tdd build handoff; do
-  if [ -e "$DEST/$skill" ]; then
-    echo "skip existing: $skill"
-  else
-    cp -R "$skill" "$DEST/"
-  fi
-done
-```
-
-Restart Codex after installation so the skill list refreshes.
-
-## Operating Defaults
-
-- Existing repository instructions and artifacts stay authoritative.
-- Local files are the default source of truth.
-- External issues are created only when explicitly requested.
-- Existing branches and unrelated dirty changes are preserved.
-- Material decisions are asked one at a time; routine reversible choices can be delegated.
-- Completion requires implementation, review, and real verification evidence.
+</div>
