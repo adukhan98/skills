@@ -1,4 +1,0 @@
-interface:
-  display_name: "Tickets"
-  short_description: "Turn specs into implementation tickets"
-  default_prompt: "Use $tickets to turn this spec into ready implementation issues."
